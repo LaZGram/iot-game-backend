@@ -1,0 +1,60 @@
+# Example POST request body for testing
+
+POST http://localhost:3000/one-pad-mode/sessions
+Content-Type: application/json
+
+{
+  "padId": 0,
+  "hitCount": 15,
+  "missCount": 3,
+  "totalRounds": 18,
+  "accuracy": 83.3,
+  "sessionStartTime": 1703462400000,
+  "sessionDuration": 60,
+  "averageReactionTime": 450,
+  "pressTimes": [420, 380, 510, 440, 390, 465, 520, 410, 395, 430, 455, 400, 490, 425, 445],
+  "pressRecords": [
+    {
+      "pressNumber": 1,
+      "color": "green",
+      "result": "hit",
+      "reactionTime": 420,
+      "timestamp": 1703462401000
+    },
+    {
+      "pressNumber": 2,
+      "color": "red",
+      "result": "miss",
+      "reactionTime": 380,
+      "timestamp": 1703462403000
+    },
+    {
+      "pressNumber": 3,
+      "color": "green",
+      "result": "hit",
+      "reactionTime": 510,
+      "timestamp": 1703462405000
+    },
+    {
+      "pressNumber": 4,
+      "color": "green",
+      "result": "hit",
+      "reactionTime": 440,
+      "timestamp": 1703462407000
+    },
+    {
+      "pressNumber": 5,
+      "color": "green",
+      "result": "hit",
+      "reactionTime": 390,
+      "timestamp": 1703462409000
+    }
+  ],
+  "gameConfig": {
+    "redProbability": 0.3,
+    "redDisplayDuration": 800,
+    "greenTimeout": 3000,
+    "enableGreenTimeout": true,
+    "sessionTimeLimit": 60
+  }
+}
